@@ -1,0 +1,8 @@
+COLD_FORK_OVERHEAD size=64 p=8 time_ms=0.229
+COLD_WITH_IF size=64 p=8 seq_ms=0.132 par_ms=0.134
+COLD_FORK_OVERHEAD size=100 p=8 time_ms=0.226
+COLD_WITH_IF size=100 p=8 seq_ms=0.242 par_ms=0.244
+COLD_FORK_OVERHEAD size=128 p=8 time_ms=0.226
+COLD_WITH_IF size=128 p=8 seq_ms=0.461 par_ms=0.455
+COLD_FORK_OVERHEAD size=256 p=8 time_ms=0.434
+COLD_WITH_IF size=256 p=8 seq_ms=2.173 par_ms=0.712
