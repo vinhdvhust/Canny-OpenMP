@@ -1,0 +1,16 @@
+# Compiled binaries and object files
+canny_omp
+bench_all
+bench_clean
+cold_if_test
+*.o
+*.out
+
+# Generated PGM output images (~16 MB each at 4096x4096)
+*.pgm
+
+# Python / Editor / OS
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
